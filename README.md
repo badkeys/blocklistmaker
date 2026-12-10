@@ -21,6 +21,7 @@ blocklist:
  https://github.com/badkeys/pkgkeys
  https://github.com/badkeys/fwkeys
  https://github.com/badkeys/osimagekeys
+ https://github.com/badkeys/trivialkeys
 ```
 
 *blocklistmaker* is a python script to create truncated hashes in suitable formats for

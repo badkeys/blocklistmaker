@@ -126,6 +126,13 @@
       "path": "main"
     },
     {
+      "id": 18,
+      "name": "trivialkeys",
+      "type": "github",
+      "repo": "badkeys/trivialkeys",
+      "path": "main/keys"
+    },
+    {
       "id": 99,
       "name": "new",
       "type": "new",
